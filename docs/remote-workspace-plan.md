@@ -266,8 +266,8 @@ later release.
 
 - **Asset display under WebKitGTK.** Large assets and video (range requests) through an
   asynchronous custom scheme are untried in this port.
-- **Proxy limits at zen.sys4.au.** rathole hides client addresses, so every client counts as one
-  address: 64 connections and 40 change-feed sockets per address. Uploads still depend on
+- **Proxy limits at zen.sys4.au.** zenserver allows each address 64 connections and 40 change-feed
+  sockets, so everyone behind one office or home address shares them. Uploads still depend on
   Traefik's raised 600 s read timeout.
 - **Floating windows.** These are multi-window, and every window has to pick up
   `workspace://changed` before its next bridge call. Otherwise a window that missed it routes
